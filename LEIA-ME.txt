@@ -1,0 +1,15 @@
+PROJETO: MENSAGEM DE NATAL
+
+Este projeto é uma cópia independente do site Carta para Você, adaptada para uma mensagem bíblica de Natal.
+
+ARQUIVO PRINCIPAL
+- index.html
+
+COMO TESTAR
+1. Extraia o ZIP para uma pasta nova.
+2. Abra index.html no navegador para conferir.
+
+PUBLICAÇÃO
+Crie um NOVO repositório no GitHub e envie o index.html deste projeto. Depois, ative GitHub Pages em Settings > Pages, selecionando a branch main e a pasta /(root).
+
+O projeto original romântico não foi alterado.
